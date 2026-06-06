@@ -97,9 +97,8 @@ export function useQuickLatex() {
       const elapsed = ((performance.now() - t0) / 1000).toFixed(2);
       setError(
         `Network error: ${err.message}\n\n` +
-        `Note: If you see a CORS error, try installing a browser extension\n` +
-        `like "CORS Unblock" or use a proxy. The QuickLaTeX API may\n` +
-        `restrict cross-origin requests from browsers.`
+        `Check your internet connection and try again.\n` +
+        `If the problem persists, the QuickLaTeX service may be temporarily unavailable.`
       );
       setStatus('error');
       setRenderTime(elapsed);
